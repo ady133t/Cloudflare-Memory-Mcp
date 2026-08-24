@@ -23,7 +23,7 @@ The dashboard lists every project known to the account, including memory, entity
 relation, and last-active counts.
 
 <p align="center">
-  <img src="docs/screenshots/project-list.png" alt="Cloudflare Memory MCP project list" width="100%" height="80%" />
+  <img src="docs/screenshots/project-list.png" alt="Cloudflare Memory MCP project list" width="100%" />
 </p>
 
 ### Knowledge Graph
@@ -32,7 +32,7 @@ Open a project to inspect its memories and graph. The graph supports curved,
 directional edges, hover highlighting, wheel zoom, drag panning, and reset controls.
 
 <p align="center">
-  <img src="docs/screenshots/knowledge-graph.png" alt="Cloudflare Memory MCP knowledge graph" width="100%" height="80%" />
+  <img src="docs/screenshots/knowledge-graph.png" alt="Cloudflare Memory MCP knowledge graph" width="100%" />
 </p>
 
 ## How folder isolation works
