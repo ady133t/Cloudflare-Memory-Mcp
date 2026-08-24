@@ -22,14 +22,18 @@ opencode ── MCP (streamable HTTP + Bearer auth) ──> Worker
 The dashboard lists every project known to the account, including memory, entity,
 relation, and last-active counts.
 
-![Cloudflare Memory MCP project list](docs/screenshots/project-list.png)
+<p align="center">
+  <img src="docs/screenshots/project-list.png" alt="Cloudflare Memory MCP project list" width="100%" />
+</p>
 
 ### Knowledge Graph
 
 Open a project to inspect its memories and graph. The graph supports curved,
 directional edges, hover highlighting, wheel zoom, drag panning, and reset controls.
 
-![Cloudflare Memory MCP knowledge graph](docs/screenshots/knowledge-graph.png)
+<p align="center">
+  <img src="docs/screenshots/knowledge-graph.png" alt="Cloudflare Memory MCP knowledge graph" width="100%" />
+</p>
 
 ## How folder isolation works
 
