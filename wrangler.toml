@@ -1,0 +1,36 @@
+name = "cloudflare-memory-mcp"
+main = "src/index.ts"
+compatibility_date = "2026-07-02"
+compatibility_flags = ["nodejs_compat"]
+
+# Run `npm run setup` to create these resources and fill in the IDs.
+[[d1_databases]]
+binding = "DB"
+database_name = "memory"
+database_id = "f2273c4a-1025-4e5f-af01-311d4a020503"
+migrations_dir = "migrations"
+
+[[vectorize]]
+binding = "VECTORIZE"
+index_name = "memory-vectors"
+
+[[kv_namespaces]]
+binding = "MEMORY_KV"
+id = "c73937e6d52544679442fe539c53e31d"
+
+[ai]
+binding = "AI"
+
+# Session host for the MCP server: pins each client's session + SSE stream to
+# one isolate so MCP roots (folder detection) work reliably. SQLite backend is
+# the only one available on the Workers Free plan.
+[[durable_objects.bindings]]
+name = "MCP_SESSION"
+class_name = "McpSession"
+
+[[migrations]]
+tag = "v1"
+new_sqlite_classes = ["McpSession"]
+
+[observability]
+enabled = true
