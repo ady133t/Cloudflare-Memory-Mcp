@@ -181,7 +181,7 @@ function noteCard(n) {
   (n.tags || []).forEach(function (t) { tags += '<span class="tag">' + esc(t) + "</span>"; });
   return '<div class="note"><div>' + esc(n.content) +
     '</div><div class="meta"><span class="tag">' + esc(n.type) + "</span>" + tags +
-    '<span>updated ' + esc(new Date(n.updated_at).toLocaleString()) + "</span>" +
+    '<span>updated ' + esc(new Date(n.updatedAt).toLocaleString()) + "</span>" +
     '<span class="mono">' + esc(n.id) + "</span></div></div>";
 }
 
